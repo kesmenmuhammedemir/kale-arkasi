@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="582">
+<path d="M7.5,7.5h401v567H8z" fill="#393"/>
+<path d="M15,15h386v552H15zM15,291h386M263,291a55,55 0 0 0 -110,0a55,55 0 0 0 110,0M98,15v110h220v-110M153,15v55h110v-55M98,567v-110h220v110M153,567v-55h110v55" fill="none" stroke="#fff"/>
+<g stroke="#000" stroke-width="2.5">
+	<g fill="#ff0d0d">
+		<circle r="23" cx="56" cy="125"/>
+		<circle r="23" cx="208" cy="70"/>
+		<circle r="23" cx="360" cy="125"/>
+	</g>
+	<g fill="#ff0">
+		<circle r="23" cx="98" cy="268"/>
+		<circle r="23" cx="208" cy="291"/>
+		<circle r="23" cx="318" cy="268"/>
+	</g>
+	<g fill="#3b0dff">
+		<circle r="23" cx="56" cy="411"/>
+		<circle r="23" cx="153" cy="434"/>
+		<circle r="23" cx="263" cy="434"/>
+		<circle r="23" cx="360" cy="411"/>
+	</g>
+	<circle r="23" cx="208" cy="512" fill="#888"/>
+</g>
+<g font-size="18px" text-anchor="middle" font-family="Bitstream Vera Sans">
+	<switch><text x="56" y="171" id="trsvg22-it" systemLanguage="it"><tspan id="trsvg1-it">Ala</tspan></text><text x="56" y="171" id="trsvg22"><tspan id="trsvg1">Left</tspan></text></switch>
+	<switch><text x="56" y="194" id="trsvg23-it" systemLanguage="it"><tspan id="trsvg2-it">sinistra</tspan></text><text x="56" y="194" id="trsvg23"><tspan id="trsvg2">Winger</tspan></text></switch>
+	<switch><text x="208" y="116" id="trsvg24-it" systemLanguage="it"><tspan id="trsvg3-it">Prima</tspan></text><text x="208" y="116" id="trsvg24"><tspan id="trsvg3">Centre</tspan></text></switch>
+	<switch><text x="208" y="139" id="trsvg25-it" systemLanguage="it"><tspan id="trsvg4-it">punta</tspan></text><text x="208" y="139" id="trsvg25"><tspan id="trsvg4">Forward</tspan></text></switch>
+	<switch><text x="360" y="171" id="trsvg26-it" systemLanguage="it"><tspan id="trsvg5-it">Ala</tspan></text><text x="360" y="171" id="trsvg26"><tspan id="trsvg5">Right</tspan></text></switch>
+	<switch><text x="360" y="194" id="trsvg27-it" systemLanguage="it"><tspan id="trsvg6-it">destra</tspan></text><text x="360" y="194" id="trsvg27"><tspan id="trsvg6">Winger</tspan></text></switch>
+	<switch><text x="98" y="314" id="trsvg28-it" systemLanguage="it"><tspan id="trsvg7-it">Mezzala</tspan></text><text x="98" y="314" id="trsvg28"><tspan id="trsvg7">Centre</tspan></text></switch>
+	<switch><text x="98" y="337" id="trsvg29-it" systemLanguage="it"><tspan id="trsvg8-it">sinistra</tspan></text><text x="98" y="337" id="trsvg29"><tspan id="trsvg8">Midfield</tspan></text></switch>
+	<switch><text x="208" y="337" id="trsvg30-it" systemLanguage="it"><tspan id="trsvg9-it">Mediano</tspan></text><text x="208" y="337" id="trsvg30"><tspan id="trsvg9">Centre</tspan></text></switch>
+	<switch><text x="208" y="360" id="trsvg31-it" systemLanguage="it"><tspan id="trsvg10-it"> </tspan></text><text x="208" y="360" id="trsvg31"><tspan id="trsvg10">Midfield</tspan></text></switch>
+	<switch><text x="318" y="314" id="trsvg32-it" systemLanguage="it"><tspan id="trsvg11-it">Mezzala</tspan></text><text x="318" y="314" id="trsvg32"><tspan id="trsvg11">Centre</tspan></text></switch>
+	<switch><text x="318" y="337" id="trsvg33-it" systemLanguage="it"><tspan id="trsvg12-it">destra</tspan></text><text x="318" y="337" id="trsvg33"><tspan id="trsvg12">Midfield</tspan></text></switch>
+	<switch><text x="56" y="457" id="trsvg34-it" systemLanguage="it"><tspan id="trsvg13-it">Tezino</tspan></text><text x="56" y="457" id="trsvg34"><tspan id="trsvg13">Full</tspan></text></switch>
+	<switch><text x="56" y="480" id="trsvg35-it" systemLanguage="it"><tspan id="trsvg14-it">sinistro</tspan></text><text x="56" y="480" id="trsvg35"><tspan id="trsvg14">Back</tspan></text></switch>
+	<switch><text x="153" y="480" id="trsvg36-it" systemLanguage="it"><tspan id="trsvg15-it">Centrale</tspan></text><text x="153" y="480" id="trsvg36"><tspan id="trsvg15">Centre</tspan></text></switch>
+	<switch><text x="153" y="503" id="trsvg37-it" systemLanguage="it"><tspan id="trsvg16-it"> </tspan></text><text x="153" y="503" id="trsvg37"><tspan id="trsvg16">Back</tspan></text></switch>
+	<switch><text x="263" y="480" id="trsvg38-it" systemLanguage="it"><tspan id="trsvg17-it">Centrale</tspan></text><text x="263" y="480" id="trsvg38"><tspan id="trsvg17">Centre</tspan></text></switch>
+	<switch><text x="263" y="503" id="trsvg39-it" systemLanguage="it"><tspan id="trsvg18-it"> </tspan></text><text x="263" y="503" id="trsvg39"><tspan id="trsvg18">Back</tspan></text></switch>
+	<switch><text x="360" y="457" id="trsvg40-it" systemLanguage="it"><tspan id="trsvg19-it">Terzino</tspan></text><text x="360" y="457" id="trsvg40"><tspan id="trsvg19">Full</tspan></text></switch>
+	<switch><text x="360" y="480" id="trsvg41-it" systemLanguage="it"><tspan id="trsvg20-it">destro</tspan></text><text x="360" y="480" id="trsvg41"><tspan id="trsvg20">Back</tspan></text></switch>
+	<switch><text x="208" y="558" id="trsvg42-it" systemLanguage="it"><tspan id="trsvg21-it">Portiere</tspan></text><text x="208" y="558" id="trsvg42"><tspan id="trsvg21">Keeper</tspan></text></switch>
+</g>
+</svg>

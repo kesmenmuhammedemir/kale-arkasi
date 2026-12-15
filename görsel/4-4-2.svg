@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="582">
+<path d="M7.5,7.5h401v567H8z" fill="#393"/>
+<path d="M15,15h386v552H15zM15,291h386M263,291a55,55 0 0 0 -110,0a55,55 0 0 0 110,0M98,15v110h220v-110M153,15v55h110v-55M98,567v-110h220v110M153,567v-55h110v55" fill="none" stroke="#fff"/>
+<g stroke="#000" stroke-width="2.5">
+	<g fill="#ff0d0d">
+		<circle r="23" cx="153" cy="97"/>
+		<circle r="23" cx="263" cy="97"/>
+	</g>
+	<g fill="#ff0">
+		<circle r="23" cx="56" cy="236"/>
+		<circle r="23" cx="153" cy="291"/>
+		<circle r="23" cx="263" cy="291"/>
+		<circle r="23" cx="360" cy="236"/>
+	</g>
+	<g fill="#3b0dff">
+		<circle r="23" cx="56" cy="411"/>
+		<circle r="23" cx="153" cy="434"/>
+		<circle r="23" cx="263" cy="434"/>
+		<circle r="23" cx="360" cy="411"/>
+	</g>
+	<circle r="23" cx="208" cy="512" fill="#888"/>
+</g>
+<g font-size="18px" text-anchor="middle" font-family="Bitstream Vera Sans">
+	<text x="153" y="143">Centre</text>
+	<text x="153" y="166">Forward</text>
+	<text x="263" y="143">Centre</text>
+	<text x="263" y="166">Forward</text>
+	<text x="56" y="282">Side</text>
+	<text x="56" y="305">Midfielder</text>
+	<text x="153" y="337">Centre</text>
+	<text x="153" y="360">Midfield</text>
+	<text x="263" y="337">Centre</text>
+	<text x="263" y="360">Midfield</text>
+	<text x="360" y="282">Side</text>
+	<text x="360" y="305">Midfielder</text>
+	<text x="56" y="457">Full</text>
+	<text x="56" y="480">Back</text>
+	<text x="153" y="480">Centre</text>
+	<text x="153" y="503">Back</text>
+	<text x="263" y="480">Centre</text>
+	<text x="263" y="503">Back</text>
+	<text x="360" y="457">Full</text>
+	<text x="360" y="480">Back</text>
+	<text x="208" y="558">Keeper</text>
+</g>
+</svg>

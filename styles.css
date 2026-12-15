@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  background-color: #f4f6f8;
+  color: #1f2933;
+}
+
+h1 {
+  text-decoration: underline;
+  color: #0f3d2e;
+}
+
+h2 {
+  color: #14532d;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.kutu {
+  background-color: #ffffff;
+  border: 2px solid #14532d;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.satir-vurgulu {
+  background-color: #e6f4ea;
+  color: #0f3d2e;
+  border-left: 4px solid #14532d;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.liste-satir {
+  background-color: #eef6f0;
+  color: #1f2933;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.yazi-koyu {
+  color: #0f3d2e;
+}
+
+.yazi-acik {
+  color: #475569;
+}
+
+a {
+  color: #0f5132;
+  font-weight: bold;
+  margin-right: 12px;
+}
