@@ -6,6 +6,7 @@ Proje Bilgileri
 -Site Adı:Kale Arkası
 -Hazırlayan:Muhammed Emir Kesmen
 -Çalışma:HTML ve CSS Dönem Ödevi
+
 Sayfalar ve Yapı
 - Ana Sayfa:Genel tanıtım ve öne çıkan futbol içerikleri
 - Mevkiler:Sahadaki oyuncu mevkilerine dair bilgiler
